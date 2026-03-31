@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Bags</title>
+
+<style>
+body{
+font-family:Arial;
+text-align:center;
+padding:40px;
+background:rgb(237, 193, 237);
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card{
+background:white;
+margin:20px;
+padding:15px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+width:320px;
+}
+
+img{
+width:100%;
+border-radius:10px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover{
+transform: scale(1.1);
+box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h1{
+color:#5a4fcf;
+}
+
+.actions{
+margin-top:10px;
+}
+
+button{
+margin:5px;
+padding:8px 12px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+color:white;
+}
+
+.like{ background:#e91e63; }
+.buy{ background:#4CAF50; }
+.share{ background:#2196F3; }
+.wishlist{ background:#ff9800; }
+</style>
+
+<script>
+
+// ❤️ LIKE / LIKED
+function like(btn){
+if(btn.innerHTML == "🤍 Like"){
+    btn.innerHTML = "❤️ Liked";
+    btn.style.background = "#c2185b";
+}else{
+    btn.innerHTML = "🤍 Like";
+    btn.style.background = "#e91e63";
+}
+}
+
+// 🛒 BUY
+function buy(){
+alert("Redirecting to purchase page 🛒");
+}
+
+// 🔗 SHARE
+function share(){
+alert("Share this item 🔗");
+}
+
+// 💖 WISHLIST
+function wishlist(btn){
+if(btn.innerHTML === "🤍 Wishlist"){
+    btn.innerHTML = "💖 Added";
+    btn.style.background = "#ff5722";
+}else{
+    btn.innerHTML = "🤍 Wishlist";
+    btn.style.background = "#ff9800";
+}
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h1>COLLEGE BAGS 🎒</h1>
+
+<div class="container">
+
+<!-- 1 to 15 Bags -->
+<script>
+for(let i=1;i<=15;i++){
+document.write(`
+<div class="card">
+<img src="bag${i}.jpg">
+<div class="actions">
+<button class="like" onclick="like(this)">🤍 Like</button>
+<button class="buy" onclick="buy()">Buy Now</button>
+<button class="share" onclick="share()">Share</button>
+<button class="wishlist" onclick="wishlist(this)">🤍 Wishlist</button>
+</div>
+</div>
+`)
+}
+</script>
+
+</div>
+
+<br><br>
+
+<button onclick="history.back()" style="background:#5a4fcf;">⬅ Back</button>
+
+</body>
+</html>

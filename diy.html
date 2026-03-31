@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DIY Crafts</title>
+
+<style>
+body{
+font-family:Arial;
+background:rgb(237, 193, 237);;
+text-align:center;
+padding:40px;
+}
+
+h1{
+color:#3c8c5a;
+}
+
+/* Container */
+.container{
+display:inline-block;
+margin:20px;
+}
+
+/* Image */
+img{
+width:300px;
+border-radius:10px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover{
+transform: scale(1.1);
+box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+.actions{
+margin-top:10px;
+}
+
+.actions button, .actions a{
+padding:6px 12px;
+margin:5px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+color:white;
+}
+
+.like{ background:#ff4d4d; }
+.comment{ background:#3498db; }
+.share{ background:#2ecc71; }
+.download{ background:#9b59b6; }
+
+/* Comment box */
+.comment-box{
+display:none;
+margin-top:10px;
+}
+
+input{
+padding:5px;
+width:70%;
+}
+
+/* Back button */
+.back-btn{
+margin-top:30px;
+padding:10px 20px;
+background:#3c8c5a;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>DIY CRAFTS ✂️🎨</h1>
+
+<!-- 🔁 Repeat for all images -->
+
+<!-- 1 -->
+<div class="container">
+<img src="diy1.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy1.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 2 -->
+<div class="container">
+<img src="diy2.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy2.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 3 -->
+<div class="container">
+<img src="diy3.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy3.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 4 -->
+<div class="container">
+<img src="diy4.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy4.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 5 -->
+<div class="container">
+<img src="diy5.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy5.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 6 -->
+<div class="container">
+<img src="diy6.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy6.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 7 -->
+<div class="container">
+<img src="diy7.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy7.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 8 -->
+<div class="container">
+<img src="diy8.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy8.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 9 -->
+<div class="container">
+<img src="diy9.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy9.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 10 -->
+<div class="container">
+<img src="diy10.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy10.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 11 -->
+<div class="container">
+<img src="diy11.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy11.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 12 -->
+<div class="container">
+<img src="diy12.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy12.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 13 -->
+<div class="container">
+<img src="diy13.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy13.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 14 -->
+<div class="container">
+<img src="diy14.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy14.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 15 -->
+<div class="container">
+<img src="diy15.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy15.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<!-- 16 -->
+<div class="container">
+<img src="diy16.jpg">
+<div class="actions">
+<button class="like" onclick="likePost(this)">❤️ Like</button>
+<button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+<button class="share" onclick="sharePost()">🔗 Share</button>
+<a href="diy16.jpg" download class="download">⬇ Download</a>
+</div>
+<div class="comment-box">
+<input type="text" placeholder="Write a comment...">
+</div>
+</div>
+
+<button class="back-btn" onclick="history.back()">⬅ Back</button>
+ 
+<script>
+function likePost(btn){
+    btn.innerHTML = (btn.innerHTML === "❤️ Like") ? "💖 Liked" : "❤️ Like";
+}
+
+function toggleComment(btn){
+    let box = btn.parentElement.nextElementSibling;
+    box.style.display = (box.style.display === "block") ? "none" : "block";
+}
+
+function sharePost(){
+    alert("Share this craft with your friends!");
+}
+</script>
+
+</body>
+</html>

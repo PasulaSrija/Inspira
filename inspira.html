@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Inspira</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:rgb(237, 193, 237);
+}
+
+/* navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:rgb(237, 193, 237);
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* 🔵 Circular Logo */
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:150px;
+height:150px;
+border-radius:50%;   /* makes it circle */
+object-fit:cover;
+
+}
+
+.logo span{
+font-size:22px;
+font-weight:bold;
+color:#da0f5a;
+}
+
+/* search */
+
+.search{
+padding:10px;
+width:250px;
+border-radius:20px;
+border:1px solid #ddd;
+}
+
+/* login button */
+.login-btn{
+text-decoration:none;
+color:white;
+background:#ff4f8b;
+padding:8px 15px;
+border-radius:20px;
+}
+
+/* gallery */
+
+.gallery{
+column-count:4;
+column-gap:15px;
+padding:20px;
+}
+
+.card{
+break-inside:avoid;
+margin-bottom:15px;
+border-radius:10px;
+overflow:hidden;
+background:white;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:scale(1.04);
+}
+
+.card img{
+width:100%;
+display:block;
+}
+
+.text{
+padding:10px;
+font-size:14px;
+font-weight:bold;
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<!-- 🔵 Logo -->
+<div class="logo">
+    <img src="logo1.jpeg"> 
+   
+</div>
+
+<div class="search-box">
+<input type="text" id="search" class="search" placeholder="Search inspiration...">
+</div>
+
+<a href="loginpage.html" class="login-btn">Login</a>
+
+</div>
+
+<div class="gallery">
+
+<div class="card" data-name="birthday">
+<a href="birthday.html">
+<img src="birthday.jpg">
+</a>
+<div class="text">Birthday Wishes 🎂</div>
+</div>
+
+<div class="card" data-name="arts and crafts">
+<a href="diy.html">
+<img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b">
+</a>
+<div class="text">Arts & Crafts 🎨✂️</div>
+</div>
+
+<div class="card" data-name="men clothing">
+<a href="menclothing.html">
+<img src="menoutfit.jpg">
+</a>
+<div class="text">Men Clothing 👔</div>
+</div>
+
+<div class="card" data-name="fashion style">
+<a href="clothing.html">
+<img src="womenoutfit.jpg">
+</a>
+<div class="text">Fashion Style 👗</div>
+</div>
+
+<div class="card" data-name="dashboard">
+<a href="dashboards.html">
+<img src="dashboard1.jpg">
+</a>
+<div class="text">Dashboards</div>
+</div>
+
+<div class="card" data-name="men watch">
+<a href="menwatch.html">
+<img src="watch.jpg">
+</a>
+<div class="text">Men Watches ⌚</div>
+</div>
+
+<div class="card" data-name="books">
+<a href="book.html">
+<img src="books.jpg">
+</a>
+<div class="text">Books 📚</div>
+</div>
+
+<div class="card" data-name="poetry">
+<a href="poetry.html">
+<img src="poetry.jpg">
+</a>
+<div class="text">Poetry 💬</div>
+</div>
+
+<div class="card" data-name="nail arts">
+<a href="nailart.html">
+<img src="nail.jpg">
+</a>
+<div class="text">Nail Arts 💅</div>
+</div>
+
+<div class="card" data-name="bags">
+<a href="bag.html">
+<img src="bag.jpg">
+</a>
+<div class="text">Bags 👜</div>
+</div>
+
+</div>
+
+<script>
+
+let search = document.getElementById("search")
+
+search.addEventListener("keyup",function(){
+
+let value = search.value.toLowerCase()
+let cards = document.querySelectorAll(".card")
+
+cards.forEach(card=>{
+
+let name = card.dataset.name
+
+if(name.includes(value)){
+card.style.display="block"
+}else{
+card.style.display="none"
+}
+
+})
+
+})
+
+</script>
+
+</body>
+</html>

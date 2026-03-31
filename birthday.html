@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Designs</title>
+
+<style>
+body{
+font-family:Arial;
+
+text-align:center;
+padding:40px;
+background:rgb(237, 193, 237);
+}
+
+h1{
+color:#3c8c5a;
+}
+
+/* Container */
+.container{
+display:inline-block;
+margin:20px;
+}
+
+/* Image */
+img{
+width:300px;
+border-radius:10px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover{
+transform: scale(1.1);
+box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Buttons */
+.actions{
+margin-top:10px;
+}
+
+.actions button, .actions a{
+padding:6px 12px;
+margin:5px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+text-decoration:none;
+display:inline-block;
+color:white;
+}
+
+.like{ background:#ff4d4d; }
+.comment{ background:#3498db; }
+.share{ background:#2ecc71; }
+.download{ background:#9b59b6; }
+
+/* Comment box */
+.comment-box{
+display:none;
+margin-top:10px;
+}
+
+input{
+padding:5px;
+width:70%;
+}
+
+/* Back Button Bottom */
+.back-container{
+margin-top:40px;
+text-align:center;
+}
+
+.back-container button{
+padding:12px 25px;
+background:#3c8c5a;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+.back-container button:hover{
+background:#2e6e47;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>BIRTHDAY 🍷</h1>
+
+<!-- 🔁 All Images -->
+
+<!-- Repeat block -->
+<script>
+function createImageBlock(num){
+    document.write(`
+    <div class="container">
+        <img src="Birthday${num}.jpg">
+        <div class="actions">
+            <button class="like" onclick="likePost(this)">❤️ Like</button>
+            <button class="comment" onclick="toggleComment(this)">💬 Comment</button>
+            <button class="share" onclick="sharePost()">🔗 Share</button>
+            <a href="Birthday${num}.jpg" download class="download">⬇ Download</a>
+        </div>
+        <div class="comment-box">
+            <input type="text" placeholder="Write a comment...">
+        </div>
+    </div>
+    `);
+}
+
+for(let i=1;i<=16;i++){
+    createImageBlock(i);
+}
+</script>
+
+<!-- 🔙 Back Button at Bottom -->
+<div class="back-container">
+    <button onclick="history.back()">⬅ Back</button>
+</div>
+
+<script>
+function likePost(btn){
+    btn.innerHTML = (btn.innerHTML === "❤️ Like") ? "💖 Liked" : "❤️ Like";
+}
+
+function toggleComment(btn){
+    let box = btn.parentElement.nextElementSibling;
+    box.style.display = (box.style.display === "block") ? "none" : "block";
+}
+
+function sharePost(){
+    alert("Share this birthday design!");
+}
+</script>
+
+</body>
+</html>
